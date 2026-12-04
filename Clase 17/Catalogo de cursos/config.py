@@ -1,7 +1,8 @@
 import os
 from dotenv import load_dotenv
+from pathlib import Path
 
-load_dotenv()
+load_dotenv(Path(__file__).with_name("variables.env"))
 
 class Config:
     SECRET_KEY = os.getenv(
